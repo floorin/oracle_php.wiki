@@ -30,10 +30,12 @@ Public methods:<br>
 [$employeeTable->beginTransaction()](https://github.com/floorin/oracle_php/wiki/beginTransaction)<br>
 [$employeeTable->rollback()](https://github.com/floorin/oracle_php/wiki/rollback)<br>
 [$employeeTable->commit()](https://github.com/floorin/oracle_php/wiki/commit)<br>
+[$employeeTable->fetchTable()](https://github.com/floorin/oracle_php/wiki/fetchTable)<br>
+[$employeeTable->exportAsArray()](https://github.com/floorin/oracle_php/wiki/exportAsArray)<br>
+[$employeeTable->skipAttributes()](https://github.com/floorin/oracle_php/wiki/skipAttributes)<br>
+[$employeeTable->skipAttributesOnCreate()](https://github.com/floorin/oracle_php/wiki/skipAttributesOnCreate)<br>
+[$employeeTable->skipAttributesOnUpdate()](https://github.com/floorin/oracle_php/wiki/skipAttributesOnUpdate)<br>
 [$employeeTable->sql_query()](https://github.com/floorin/oracle_php/wiki/sql_query)<br>
-
-$employeeTable->fetchTable<br>
-$employeeTable->exportAsArray<br>
 $employeeTable->getColumnsInfo<br>
 $employeeTable->setDataFormat<br>
 
