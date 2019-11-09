@@ -26,7 +26,7 @@ Public methods:<br>
 [$employeeTable->update()](https://github.com/floorin/oracle_php/wiki/update)<br>
 [$employeeTable->delete()](https://github.com/floorin/oracle_php/wiki/delete)<br>
 [$employeeTable->next()](https://github.com/floorin/oracle_php/wiki/next)<br>
-
+[$employeeTable->setDataFormat()](https://github.com/floorin/oracle_php/wiki/setDataFormat)<br>
 [$employeeTable->beginTransaction()](https://github.com/floorin/oracle_php/wiki/beginTransaction)<br>
 [$employeeTable->rollback()](https://github.com/floorin/oracle_php/wiki/rollback)<br>
 [$employeeTable->commit()](https://github.com/floorin/oracle_php/wiki/commit)<br>
@@ -37,5 +37,4 @@ Public methods:<br>
 [$employeeTable->skipAttributesOnUpdate()](https://github.com/floorin/oracle_php/wiki/skipAttributesOnUpdate)<br>
 [$employeeTable->sql_query()](https://github.com/floorin/oracle_php/wiki/sql_query)<br>
 $employeeTable->getColumnsInfo<br>
-$employeeTable->setDataFormat<br>
 
