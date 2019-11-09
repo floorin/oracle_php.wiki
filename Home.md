@@ -12,12 +12,12 @@ SALARY NUMBER(7,2)
 )
 ```
 If the instance is $employeeTable=$OCIDB->loadModel('EmployeeModel'), then we'll have these properties:<br>
-_**$employeeTable->empno**_<br>
-_**$employeeTable->firstname**_<br>
-_**$employeeTable->birthdate**_<br>
-_**$employeeTable->hiredate**_<br>
-_**$employeeTable->job**_<br>
-_**$employeeTable->salary**_<br>
+**$employeeTable->empno**<br>
+**$employeeTable->firstname**<br>
+**$employeeTable->birthdate**<br>
+**$employeeTable->hiredate**<br>
+**$employeeTable->job**<br>
+**$employeeTable->salary**<br>
 <br>
 Public methods:<br>
 [$employeeTable->findFirst()](https://github.com/floorin/oracle_php/wiki/findFirst)<br>
