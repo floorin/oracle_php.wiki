@@ -20,7 +20,7 @@ $employeeTable->job<br>
 $employeeTable->salary<br>
 <br>
 Public methods:<br>
-$employeeTable->findFirst<br>
+[$employeeTable->findFirst()](https://github.com/floorin/oracle_php/wiki/findFirst)<br>
 $employeeTable->find<br>
 $employeeTable->fetchTable<br>
 $employeeTable->next<br>
