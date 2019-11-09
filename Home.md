@@ -11,7 +11,7 @@ JOB VARCHAR(30) NOT NULL,
 SALARY NUMBER(7,2)
 )
 ```
-If the instance is $employeeTable=$OCIDB->loadModel('EmployeeModel'), then we'll have these properties:<br>
+If the instance is $employeeTable=$OCIDB->loadModel('EmployeeModel'), then, automatically we'll get these properties:<br>
 **$employeeTable->empno**<br>
 **$employeeTable->firstname**<br>
 **$employeeTable->birthdate**<br>
