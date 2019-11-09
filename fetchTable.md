@@ -1,5 +1,6 @@
-fetchTable
+### fetchTable
 Getting all rows from a table for given conditions. The maximum number of rows is limited to private property **MAXIMUM_PREFETCH_NUMBER**
+
 **fetchTable()** will return all rows, instead **find()** will get you a cursor where you can use **next()** method.
 Example
 ```php
