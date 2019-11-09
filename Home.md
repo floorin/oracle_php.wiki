@@ -1,5 +1,5 @@
 Automatically, all table columns becomes properties.
-To easily understand, let's suppose we are dealing with this table:
+To easily understand, let's suppose we have this table (Oracle, of course):
 ```sql
 CREATE TABLE EMPLOYEE
 (EMPNO NUMBER NOT NULL,
