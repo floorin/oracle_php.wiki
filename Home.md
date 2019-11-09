@@ -27,6 +27,11 @@ Public methods:<br>
 [$employeeTable->delete()](https://github.com/floorin/oracle_php/wiki/delete)<br>
 [$employeeTable->next()](https://github.com/floorin/oracle_php/wiki/next)<br>
 
+[$employeeTable->beginTransaction()](https://github.com/floorin/oracle_php/wiki/beginTransaction)<br>
+[$employeeTable->rollback()](https://github.com/floorin/oracle_php/wiki/rollback)<br>
+[$employeeTable->commit()](https://github.com/floorin/oracle_php/wiki/commit)<br>
+[$employeeTable->sql_query()](https://github.com/floorin/oracle_php/wiki/sql_query)<br>
+
 $employeeTable->fetchTable<br>
 $employeeTable->exportAsArray<br>
 $employeeTable->getColumnsInfo<br>
