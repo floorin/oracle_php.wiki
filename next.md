@@ -9,5 +9,7 @@ $employeeTable->find([
 		    ]);
 while($employeeTable->next()){
 //do stuff
+$employeeTable->salary=$employeeTable->salary+100;
+$employeeTable->update();
 }
 ```
