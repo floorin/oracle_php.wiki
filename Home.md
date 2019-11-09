@@ -31,8 +31,8 @@ then, $employeeTable will get automatically these properties:<br>
 <br>
 Additionally, other useful properties will be available:
 <br>
-**$employeeTable->error_code**<br>
-**$employeeTable->error_message**<br>
+**$employeeTable->_error_code**<br>
+**$employeeTable->_error_message**<br>
 **$employeeTable->arrColsInfo**<br>
 <br>
 Public methods:<br>
