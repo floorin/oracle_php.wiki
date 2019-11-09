@@ -21,12 +21,13 @@ $employeeTable->salary<br>
 <br>
 Public methods:<br>
 [$employeeTable->findFirst()](https://github.com/floorin/oracle_php/wiki/findFirst)<br>
-$employeeTable->find<br>
+[$employeeTable->find()](https://github.com/floorin/oracle_php/wiki/find)<br>
+[$employeeTable->create()](https://github.com/floorin/oracle_php/wiki/create)<br>
+[$employeeTable->update()](https://github.com/floorin/oracle_php/wiki/update)<br>
+[$employeeTable->delete()](https://github.com/floorin/oracle_php/wiki/delete)<br>
+[$employeeTable->next()](https://github.com/floorin/oracle_php/wiki/next)<br>
+
 $employeeTable->fetchTable<br>
-$employeeTable->next<br>
-$employeeTable->update<br>
-$employeeTable->create<br>
-$employeeTable->delete<br>
 $employeeTable->exportAsArray<br>
 $employeeTable->getColumnsInfo<br>
 $employeeTable->setDataFormat<br>
