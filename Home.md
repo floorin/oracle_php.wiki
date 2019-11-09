@@ -29,11 +29,12 @@ then, $employeeTable will get automatically these properties:<br>
 **$employeeTable->job**<br>
 **$employeeTable->salary**<br>
 <br>
-Additionally, another useful properties will be available:
+Additionally, other useful properties will be available:
 <br>
 **$employeeTable->error_code**<br>
 **$employeeTable->error_message**<br>
 **$employeeTable->arrColsInfo**<br>
+<br>
 Public methods:<br>
 [$employeeTable->findFirst()](https://github.com/floorin/oracle_php/wiki/findFirst)<br>
 [$employeeTable->find()](https://github.com/floorin/oracle_php/wiki/find)<br>
