@@ -19,9 +19,9 @@ class EmployeeModel extends OCIdb{
         $this->table_name='employee';
     }    
 }
-**$employeeTable**=$OCIDB->loadModel('EmployeeModel')
+$employeeTable=$OCIDB->loadModel('EmployeeModel')
 ```
-then, automatically we'll get these properties:<br>
+then, $employeeTable will get automatically these properties:<br>
 **$employeeTable->empno**<br>
 **$employeeTable->firstname**<br>
 **$employeeTable->birthdate**<br>
