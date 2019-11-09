@@ -5,7 +5,7 @@ Example:
 require('path_to_\OCIdb.php');
 class EmployeeModel extends OCIdb{
     public function setSource(){
-        $this->table_name='employee';
+        $this->_table_name='employee';
         $this->skipAttributesOnUpdate(['birthdate','salary']);
     }    
 }
