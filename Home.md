@@ -11,7 +11,17 @@ JOB VARCHAR(30) NOT NULL,
 SALARY NUMBER(7,2)
 )
 ```
-If the instance is $employeeTable=$OCIDB->loadModel('EmployeeModel'), then, automatically we'll get these properties:<br>
+If the instance is **$employeeTable**, like below:
+```php
+require('path_to_\OCIdb.php');
+class EmployeeModel extends OCIdb{
+    public function setSource(){
+        $this->table_name='employee';
+    }    
+}
+**$employeeTable**=$OCIDB->loadModel('EmployeeModel')
+```
+then, automatically we'll get these properties:<br>
 **$employeeTable->empno**<br>
 **$employeeTable->firstname**<br>
 **$employeeTable->birthdate**<br>
