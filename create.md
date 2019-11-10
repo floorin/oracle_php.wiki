@@ -1,5 +1,5 @@
 ### create
-Insert a new row in table.
+Insert a new row in table.<br>
 Examples<br>
 Insert the current row from the cursor as a new row in table.
 ```php
