@@ -7,9 +7,10 @@ $employeeTable->find([
 					":vempno" => 123
 				    ]
 		    ]);
-while($employeeTable->next()){
+while($employeeTable->rowExists){
 //do stuff
 $employeeTable->salary=$employeeTable->salary+100;
 $employeeTable->update();
+$employeeTable->next();
 }
 ```
