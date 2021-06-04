@@ -1,5 +1,5 @@
 ### paginate
-Return an array.
+Return an array with result or false if no rows.
 Example:
 Get page number 4 (with 10 rows in page) over a condition.
 ```php
