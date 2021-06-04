@@ -1,5 +1,13 @@
 ### paginate
-Return an array with result or false if no rows.
+Return false if no rows or and object with 5 properties.
+Example of returning values:
+```php
+nrOfRowsInPage: 10
+totalPages: 5
+totalRows: 44
+pageNumber: 3
+rows: [{name:"John", salary:1100},{name:"Anne", salary:1110},{name:"Mary", salary:1120}...etc...]
+```
 Example:
 Get page number 4 (with 10 rows in page) over a condition.
 ```php
@@ -12,7 +20,7 @@ $employeeTable->paginate([
                     "order by" => "salary",
                     "paginator"  =>[
                                    "nrOfRowsInPage" => 10
-                                   "pageNumber" => 4
+                                   "pageNumber" => 3
                                    ]
 		    ]);
 ```
